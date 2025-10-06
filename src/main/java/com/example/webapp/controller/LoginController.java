@@ -10,7 +10,7 @@ import com.example.webapp.form.LoginForm;
 @Controller
 @RequestMapping("/login")
 public class LoginController {
-	
+	//編集
 	@GetMapping
 	public String showLogin(@ModelAttribute LoginForm form) {
 		// templatesフォルダ配下のlogin.htmlに遷移
